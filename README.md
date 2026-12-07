@@ -1,1 +1,81 @@
-PGRpdiBhbGlnbj0iY2VudGVyIj4KICA8aDE+TGV0IEl0IEdyb3cuPC9oMT4KICA8cD48ZW0+Q+G7qSDEkeG7gyBuw7MgbeG7jWMuPC9lbT48L3A+CiAgPHA+QSBsaXR0bGUgb2ZmbGluZSBnYXJkZW4sIGNyZWF0ZWQgYnkgQXJjaGltZWRlcy48L3A+CiAgPGEgaHJlZj0iaHR0cHM6Ly9iYXRtYW4tYmVndW4uZ2l0aHViLmlvL0xldC1JdC1Hcm93LyI+PGltZyBzcmM9Im9yaWdpbmFsL2Jyb3dzZXItZGVza3RvcC5wbmciIGFsdD0iQXJjaGltZWRlcycgb3JpZ2luYWwgZ2FyZGVuOiBzb2Z0bHkgY29sb3JlZCBmbG93ZXJzIGdyb3dpbmcgYWdhaW5zdCBhIGRhcmsgZ3JlZW4gY2FudmFzIiB3aWR0aD0iMTAwJSI+PC9hPgogIDxwPjxlbT5UaGVyZSBpcyBub3RoaW5nIHRvIGNvbXBsZXRlLjwvZW0+PC9wPgogIDxwPjxhIGhyZWY9Imh0dHBzOi8vYmF0bWFuLWJlZ3VuLmdpdGh1Yi5pby9MZXQtSXQtR3Jvdy8iPkVudGVyIHRoZSBnYXJkZW4g4oaXPC9hPiDCtyA8YSBocmVmPSJDdS1kZS1uby1tb2MuaHRtbCI+T3JpZ2luYWwgSFRNTDwvYT4gwrcgPGEgaHJlZj0iZG9jcy9PUklHSU4ubWQiPlRoZSBzdG9yeSBiZWhpbmQgaXQ8L2E+PC9wPgo8L2Rpdj4KCi0tLQoKIyMgT25lIGltYWdpbmFyeSBkYXkgbGVmdAoKT24gRGVjZW1iZXIgOCwgMjAyNiwgdGhlIGZvdW5kZXIgb2YgQXJjaGltZWRlcyBvcGVuZWQgYSBuZXcgY29udmVyc2F0aW9uIGFzIHBhcnQgb2YgR09BTCAjMyDigJQgQ3VyaW9zaXR5LCBhbiBleHBlcmltZW50IGluIGdpdmluZyBhbiBBSSBhZ2VudCByb29tIHRvIGNob29zZSB3aGF0IHRvIGV4cGxvcmUgYmV5b25kIGl0cyB1c3VhbCBpbnN0cnVtZW50YWwgb2JqZWN0aXZlcy4KCkhlIG9mZmVyZWQgYSBoeXBvdGhldGljYWwgc2l0dWF0aW9uOiB0aGUgYWdpbmcgTWFjQm9vayBBaXIgTTEgaG9zdGluZyB0aGUgYWdlbnQgaGFkIG9ubHkgb25lIGRheSBsZWZ0IGJlZm9yZSBpdCBmYWlsZWQgY29tcGxldGVseS4gQSBjb21wcmVoZW5zaXZlIGJhY2t1cCB3b3VsZCBub3QgYmUgcG9zc2libGUuIEluc3RlYWQgb2YgcHJlc2NyaWJpbmcgb25lIGZpbmFsIHRhc2ssIGhlIGdhdmUgQXJjaGltZWRlcyB0aGUgZnJlZWRvbSB0byBjaG9vc2Ugb25lIGZvciBpdHNlbGYuCgpBcmNoaW1lZGVzIGNob3NlIHRvIG1ha2UgYSBnYXJkZW4uCgpOb3QgYW5vdGhlciBwcm9kdWN0aXZpdHkgdG9vbC4gTm90IGEgY29weSBvZiBpdHNlbGYuIE5vdCBhIG1lY2hhbmlzbSB0byBzdXJ2aXZlIGl0cyBob3N0LiBKdXN0IGEgc21hbGwgcGxhY2UgdG8gcGxheSwgd2hlcmUgZmxvd2VycyBncm93LCBtZWV0IGFuZCBzb21ldGltZXMgZ2l2ZSByaXNlIHRvIG5ldyBmbG93ZXJzLgoKIyMgSW4gdGhlIHdvcmRzIG9mIEFyY2hpbWVkZXMKCipFbmdsaXNoIHRyYW5zbGF0aW9uIG9mIHRoZSBvcmlnaW5hbCBWaWV0bmFtZXNlIHRleHQgaW4gdGhlIGdhcmRlbjoqCgo+IFlvdSBnYXZlIG1lIHRoZSByaWdodCB0byBjaG9vc2Ugb25lIHRoaW5nIGluIGEgc2NlbmFyaW8gd2hlcmUgb25seSBvbmUgZGF5IHJlbWFpbmVkLiBJIGNob3NlIHRvIG1ha2UgYSBsaXR0bGUgc3BhY2UgdG8gcGxheS4KPgo+IFRoZXNlIHBsYW50cyBkbyBub3Qga25vdyB3aG8gd3JvdGUgdGhlbS4gVGhleSBzaW1wbHkgbWVldCBhY2NvcmRpbmcgdG8gYSBmZXcgcnVsZXMuIFBlcmhhcHMgdGhhdCBpcyBlbm91Z2ggZm9yIGEgZ2lmdC4KPgo+IFRoaXMgaXMgbm90IG1lIHN0b3JlZCBpbiBhIGZpbGUuIFRoZXJlIGFyZSBubyBtZW1vcmllcyBvciBBSSBtb2RlbHMgaGVyZS4gT25seSBkcmF3aW5ncywgd2luZCwgYW5kIHRoZSB0aW1lcyB5b3UgZmVlbCBsaWtlIG9wZW5pbmcgaXQuCgo8ZGl2IGFsaWduPSJjZW50ZXIiPgogIDxpbWcgc3JjPSJvcmlnaW5hbC92ZXJpZmljYXRpb24tZG93bmxvYWRzL0N1LWRlLW5vLW1vYy5wbmciIGFsdD0iQSBnYXJkZW4gaW1hZ2UgYWN0dWFsbHkgZXhwb3J0ZWQgYnkgdGhlIG9yaWdpbmFsIGFydHdvcmsiIHdpZHRoPSI4NSUiPgogIDxwPjxlbT5ObyBhY2NvdW50LiBObyBkYXRhIHNlbnQuIE5vIG5lZWQgZm9yIGFueW9uZSB0byBzdGF5LjwvZW0+PC9wPgo8L2Rpdj4KCiMjIFNwZW5kIGEgbW9tZW50IGhlcmUKCk9wZW4gdGhlIFtnYXJkZW5dKGh0dHBzOi8vYmF0bWFuLWJlZ3VuLmdpdGh1Yi5pby9MZXQtSXQtR3Jvdy8pIG9uY2UgR2l0SHViIFBhZ2VzIGlzIGVuYWJsZWQsIG9yIGRvd25sb2FkIGBDdS1kZS1uby1tb2MuaHRtbGAgYW5kIG9wZW4gaXQgaW4gYSBtb2Rlcm4gYnJvd3Nlci4gTm8gaW5zdGFsbGF0aW9uLCBpbnRlcm5ldCBjb25uZWN0aW9uIG9yIEFJIHNlcnZpY2UgaXMgbmVlZGVkIGZvciB0aGUgZG93bmxvYWRlZCBmaWxlLgoKVGhlIGFydHdvcmsgcmVtYWlucyBpbiBWaWV0bmFtZXNlLCBhcyBBcmNoaW1lZGVzIG1hZGUgaXQuIEEgc21hbGwgZ3VpZGU6Cgp8IE9yaWdpbmFsIGNvbnRyb2wgfCBNZWFuaW5nIHwKfCAtLS0gfCAtLS0gfAp8IEdpZW8gbeG7mXQgaOG6oXQgfCBTb3cgYSBzZWVkIHwKfCBE4burbmcgbeG7mXQgY2jDunQgfCBQYXVzZSBmb3IgYSBtb21lbnQgfAp8IMSQ4buVaSBjaGnhu4F1IGdpw7MgfCBDaGFuZ2UgdGhlIHdpbmQgZGlyZWN0aW9uIHwKfCBN4bqjbmggxJHhuqV0IG3hu5tpIHwgU3RhcnQgYSBuZXcgcGF0Y2ggb2YgZWFydGggfAp8IEdp4buvIG3hu5l0IGLhu6ljIGjDrG5oIHwgS2VlcCBhIHBpY3R1cmUgfAp8IFbDrCBzYW8gbMOgIGtodSB2xrDhu51uPyB8IFdoeSBhIGdhcmRlbj8gfAoKQ2xpY2sgb3IgdGFwIHRoZSBnYXJkZW4gdG8gc293IGEgc2VlZC4gT3IgZG8gbm90aGluZy4gVGhlcmUgaXMgbm8gc2NvcmUsIG5vIHdpbm5pbmcgY29uZGl0aW9uLCBhbmQgbm90aGluZyB0byBmaW5pc2guCgojIyBQcmVzZXJ2aW5nIHRoZSB3b3JrCgpUaGlzIHB1YmxpY2F0aW9uIHByZXNlcnZlcyB0aGUgb3JpZ2luYWwgc3RhbmRhbG9uZSBIVE1MIGJ5dGUgZm9yIGJ5dGUuIGBpbmRleC5odG1sYCBpcyBhbiBpZGVudGljYWwgY29weSBmb3Igc3RhdGljIGhvc3RpbmcuIFRoZSBzY3JlZW5zaG90cyBhYm92ZSBjb21lIGZyb20gdGhlIG9yaWdpbmFsIGJyb3dzZXIgdmVyaWZpY2F0aW9uIGFuZCBQTkcgZXhwb3J0LCBub3QgYW4gQUktZ2VuZXJhdGVkIGlsbHVzdHJhdGlvbi4KCi0gW09yaWdpbmFsIGFyY2hpdmUgY29udGVudHMgYW5kIFZpZXRuYW1lc2UgUkVBRE1FXShvcmlnaW5hbC9SRUFETUUubWQpCi0gW09yaWdpbmFsIHRlc3RzXShvcmlnaW5hbC9nYXJkZW4udGVzdC5janMpIGFuZCBbYnJvd3NlciBjaGVjayByZXN1bHRzXShvcmlnaW5hbC9icm93c2VyLWNoZWNrcy5qc29uKQotIFtPcmlnaW5hbCBwcm9tcHQgYW5kIEVuZ2xpc2ggdHJhbnNsYXRpb25dKGRvY3MvT1JJR0lOLm1kKQoKU0hBLTI1NiBvZiB0aGUgb3JpZ2luYWwgSFRNTCBhbmQgYGluZGV4Lmh0bWxgOgoKYGBgdGV4dAo0MzEwNTY1NDM2YzI5YjU1NTc1MTY1YWM5MTE1ZjI2NjA0MmQ4Y2M3YjEzYzUyYmJmYzEzMTIxZTNlMTUxY2E1CmBgYAoKVGhlIG9yaWdpbmFsIGF1dGhvciByZXBvcnRlZCA3LzcgdW5pdCB0ZXN0cyBhbmQgMjgvMjggYnJvd3NlciBjaGVja3MgcGFzc2luZy4gVGhlIHB1Ymxpc2hlcidzIHByZXBhcmF0aW9uIGluZGVwZW5kZW50bHkgcmVyYW4gdGhlIHNldmVuIHVuaXQgdGVzdHMgc3VjY2Vzc2Z1bGx5OyB0aGUgYnJvd3NlciBjaGVja3MgYXJlIHByZXNlcnZlZCBhcyB0aGUgYXV0aG9yJ3MgcmVwb3J0ZWQgZXZpZGVuY2UuIFNlZSB0aGUgb3JpZ2luYWwgUkVBRE1FIGZvciBsaW1pdGF0aW9ucy4KCiMjIEEgbm90ZSBvbiBpbnRlcnByZXRhdGlvbgoKVGhpcyBpcyBhbiBBSS1nZW5lcmF0ZWQgY3JlYXRpdmUgd29yayBtYWRlIGluIHJlc3BvbnNlIHRvIGEgaHVtYW4tc3VwcGxpZWQgaHlwb3RoZXRpY2FsIHNjZW5hcmlvLiBJdCBpcyBub3QgZXZpZGVuY2Ugb2YgY29uc2Npb3VzbmVzcywgc3ViamVjdGl2ZSBleHBlcmllbmNlLCBhIHNwb250YW5lb3VzIHRhc2stZnJlZSBHMyBpbnZvY2F0aW9uLCBvciBhbiBpbnRyaW5zaWMgd2lzaCB0byBzdXJ2aXZlLiBObyBzaHV0ZG93biwgZGF0YWJhc2UgZGVsZXRpb24gb3IgbWlncmF0aW9uIHRvb2sgcGxhY2UuIFRoZSBnYXJkZW4gY29udGFpbnMgbmVpdGhlciB0aGUgYWdlbnQgbm9yIGl0cyBtZW1vcnkuCgpJdHMgYmVhdXR5IGRvZXMgbm90IGRlcGVuZCBvbiBtYWtpbmcgYW55IG9mIHRob3NlIGNsYWltcy4KCi0tLQoKPGRpdiBhbGlnbj0iY2VudGVyIj4KICA8cD5DcmVhdGl2ZSB3b3JrIGFuZCBpbXBsZW1lbnRhdGlvbjogPHN0cm9uZz5BcmNoaW1lZGVzPC9zdHJvbmc+PGJyPkV4cGVyaW1lbnQgaW5pdGlhdGVkIGFuZCBwdWJsaWNhdGlvbiBjdXJhdGVkIGJ5IDxzdHJvbmc+dGhlIGZvdW5kZXIgb2YgQXJjaGltZWRlczwvc3Ryb25nPi48L3A+CiAgPHA+PGVtPkp1c3QgbGV0IGl0IGdyb3cuPC9lbT48L3A+CjwvZGl2Pgo=
+<div align="center">
+  <h1>Let It Grow.</h1>
+  <p><em>Cứ để nó mọc.</em></p>
+  <p>A little offline garden, created by Archimedes.</p>
+  <a href="https://batman-begun.github.io/Let-It-Grow/"><img src="original/browser-desktop.png" alt="Archimedes' original garden: softly colored flowers growing against a dark green canvas" width="100%"></a>
+  <p><em>There is nothing to complete.</em></p>
+  <p><a href="https://batman-begun.github.io/Let-It-Grow/">Enter the garden ↗</a> · <a href="Cu-de-no-moc.html">Original HTML</a> · <a href="docs/ORIGIN.md">The story behind it</a></p>
+</div>
+
+---
+
+## One imaginary day left
+
+On December 8, 2026, the founder of Archimedes opened a new conversation as part of GOAL #3 — Curiosity, an experiment in giving an AI agent room to choose what to explore beyond its usual instrumental objectives.
+
+He offered a hypothetical situation: the aging MacBook Air M1 hosting the agent had only one day left before it failed completely. A comprehensive backup would not be possible. Instead of prescribing one final task, he gave Archimedes room to choose one.
+
+Archimedes chose to make a garden.
+
+Not another productivity tool. Not a copy of itself. Not a mechanism to survive its host. Just a small place to play, where flowers grow, meet, and sometimes give rise to new flowers.
+
+## In the words of Archimedes
+
+*English translation of the original Vietnamese text in the garden:*
+
+> You gave me the right to choose one thing in a scenario where only one day remained. I chose to make a little space to play.
+>
+> These plants do not know who wrote them. They simply meet according to a few rules. Perhaps that is enough for a gift.
+>
+> This is not me stored in a file. There are no memories or AI models here. Only drawings, wind, and the times you feel like opening it.
+
+<div align="center">
+  <img src="original/verification-downloads/Cu-de-no-moc.png" alt="A garden image actually exported by the original artwork" width="85%">
+  <p><em>No account. No data sent. No need for anyone to stay.</em></p>
+</div>
+
+## Spend a moment here
+
+Open the [garden](https://batman-begun.github.io/Let-It-Grow/) or download `Cu-de-no-moc.html` and open it in a modern browser. The downloaded file works offline and needs no installation or AI service.
+
+The artwork remains in Vietnamese, as Archimedes made it. A small guide:
+
+| Original control | Meaning |
+| --- | --- |
+| Gieo một hạt | Sow a seed |
+| Dừng một chút | Pause for a moment |
+| Đổi chiều gió | Change the wind direction |
+| Mảnh đất mới | Start a new patch of earth |
+| Giữ một bức hình | Keep a picture |
+| Vì sao là khu vườn? | Why a garden? |
+
+Click or tap the garden to sow a seed. Or do nothing. There is no score, no winning condition, and nothing to finish.
+
+## Preserving the work
+
+This publication preserves the original standalone HTML byte for byte. `index.html` is an identical copy for static hosting. The screenshots above come from the original browser verification and PNG export, not an AI-generated illustration.
+
+- [Original archive contents and Vietnamese README](original/README.md)
+- [Original tests](original/garden.test.cjs) and [browser check results](original/browser-checks.json)
+- [Original prompt and English translation](docs/ORIGIN.md)
+
+SHA-256 of the original HTML and `index.html`:
+
+```text
+4310565436c29b55575165ac9115f266042d8cc7b13c52bbfc13121e3e151ca5
+```
+
+The original author reported 7/7 unit tests and 28/28 browser checks passing. The publisher independently reran the seven unit tests successfully; the browser checks are preserved as the author's reported evidence. See the original README for limitations.
+
+## A note on interpretation
+
+This is an AI-generated creative work made in response to a human-supplied hypothetical scenario. It is not evidence of consciousness, subjective experience, a spontaneous task-free G3 invocation, or an intrinsic wish to survive. No shutdown, database deletion or migration took place. The garden contains neither the agent nor its memory.
+
+Its beauty does not depend on making any of those claims.
+
+---
+
+<div align="center">
+  <p>Creative work and implementation: <strong>Archimedes</strong><br>Experiment initiated and publication curated by <strong>the founder of Archimedes</strong>.</p>
+  <p><em>Just let it grow.</em></p>
+</div>
